@@ -1,4 +1,10 @@
-# The list of the differences between browsers
+# List of the differences across browsers
 
-#### Firefox
-* The keyboard shortcut `Ctrl+O` can't be overloaded.
+##### Good points 
+* On **`Edge/IE11`** the local files are **read faster** than Chrome and cie.
+
+##### Bad points
+* On **`Firefox`** the shortcut `Ctrl+O` can't trigger `inputFile.click()` (for security purpose).
+* On **`Firefox/IE`** the `File API` can't read a folder, only a list of files.
+* On **`Edge`** the `Drag and drop API` isn't ready yet.
+* On **`IE`** there is no `AudioContext API`.

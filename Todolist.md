@@ -13,7 +13,7 @@
 - [ ] `#cn` Faire en sorte que le **slider** permettent de se déplacer avec une **précision variable**.
 
 ----
-- [x] [`#au` `#cn` Les **visualisations** ne dependent plus du **volume**.]  
+- [x] [`#au` Les **visualisations** ne dependent plus du **volume**.]  
 `23 jan. 2016` 
 - [x] [`#au` `#cn` Bouton **toggle** pour les **visualisations**.]  
 `**XX** jan. 2016`  

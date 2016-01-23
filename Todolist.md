@@ -1,6 +1,5 @@
 - [ ] `#pl` Pouvoir **réordonner** les fichiers dans la **playlist**.
 - [ ] `#cn` Mode **image par image**.
-- [x] `#au` `#cn` Bouton **toggle** pour les **visualisations**.
 - [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.
 - [ ] `#st` `#cn` Pouvoir **grossir** les **sous-titres**.
 - [ ] `#st` `#cn` Pouvoir **déplacer** les **sous-titres verticalement** avec la **souris**.
@@ -14,6 +13,8 @@
 - [ ] `#cn` Faire en sorte que le **slider** permettent de se déplacer avec une **précision variable**.
 
 ----
+- [x] [`#au` `#cn` Bouton **toggle** pour les **visualisations**.]  
+`23 jan. 2016`  
 - [x] [`#pl` `#de` **Drop** the files where you want in the **playlist**.](https://git.io/vzWaw)  
 `17 jan. 2016`  
 - [x] [`#cn` `#pl` Bouton toggle **shuffleOn/Off**.](https://git.io/vzGnV)  

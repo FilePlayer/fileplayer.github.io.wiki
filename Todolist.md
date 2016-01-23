@@ -1,6 +1,7 @@
 - [ ] `#pl` Pouvoir **réordonner** les fichiers dans la **playlist**.
 - [ ] `#cn` Mode **image par image**.
-- [ ] `#au` `#cn` **Menu** pour choisir et toggle les **visualisations**.
+- [x] `#au` `#cn` Bouton **toggle** pour les **visualisations**.
+- [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.
 - [ ] `#st` `#cn` Pouvoir **grossir** les **sous-titres**.
 - [ ] `#st` `#cn` Pouvoir **déplacer** les **sous-titres verticalement** avec la **souris**.
 - [ ] `#cn` `#de` Avoir un champ **`URL`** pour loader des fichiers en **streaming**.

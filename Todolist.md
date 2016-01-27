@@ -1,3 +1,4 @@
+- [ ] `#cn` **répétition AB**.
 - [ ] `#cn` Mode **image par image**.
 - [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.
 - [ ] `#st` `#cn` Pouvoir **grossir** les **sous-titres**.

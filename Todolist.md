@@ -14,7 +14,7 @@
 ----
 - [x] [`#pl` Pouvoir **réordonner** les fichiers dans la **playlist**.](https://git.io/vzyNc)
 - [x] [`#au` Les **visualisations** ne dependent plus du **volume**.](https://git.io/vzyNl)
-- [x] [`#pl` `#de` **Drop** the files where you want in the **playlist**.](https://git.io/vzWaw)
+- [x] [`#pl` `#de` **Drop** des fichiers ou l'on veut dans la **playlist**.](https://git.io/vzWaw)
 - [x] [`#au` `#cn` Bouton **toggle** pour les **visualisations**.](https://git.io/vzyN9)
 - [x] [`#cn` `#pl` Bouton toggle **shuffleOn/Off**.](https://git.io/vzGnV)
 - [x] [`#au` **Visualisation**: **oscilloscope**.](https://git.io/vzGCM)  

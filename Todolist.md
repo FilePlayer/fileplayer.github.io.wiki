@@ -5,7 +5,6 @@
 - [ ] `#st` `#cn` Pouvoir **déplacer** les **sous-titres verticalement** avec la **souris**.
 - [ ] `#cn` `#de` Avoir un champ **`URL`** pour loader des fichiers en **streaming**.
 - [ ] `#st` `#fl` Détecter les **sous-titres** encodés en **windows-1252**.
-- [ ] `#ck` **Sauvegarder** les **préférences** dans des `cookies`.
 - [ ] `#cn` Slider **rotation**, modifier la rotation de la source video dans le player.
 - [ ] `#cn` Rendre **cuteSlider** compatible **tactile**.
 - [ ] `#cn` **Bloquer** le `dblclick` qui **zoom** automatiquement sur **mobile**.
@@ -13,6 +12,7 @@
 - [ ] `#cn` Faire en sorte que le **slider** permettent de se déplacer avec une **précision variable**.
 
 ----
+- [x] [`#ck` **Sauvegarder** les **préférences** dans des `cookies`.](https://git.io/vzQ9n)
 - [x] [`#pl` Pouvoir **réordonner** les fichiers dans la **playlist**.](https://git.io/vzyNc)
 - [x] [`#au` Les **visualisations** ne dependent plus du **volume**.](https://git.io/vzyNl)
 - [x] [`#pl` `#de` **Drop** des fichiers ou l'on veut dans la **playlist**.](https://git.io/vzWaw)

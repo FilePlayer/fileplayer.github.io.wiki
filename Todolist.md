@@ -1,3 +1,4 @@
+###### To do :
 - [ ] `#cn` **répétition AB**.
 - [ ] `#cn` Mode **image par image**.
 - [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.
@@ -12,20 +13,23 @@
 - [ ] `#cn` Faire en sorte que le **slider** permettent de se déplacer avec une **précision variable**.
 
 ----
+###### `jan. 2016` :
 - [x] [`#ck` **Sauvegarder** les **préférences** dans des `cookies`.](https://git.io/vzQ9n)
 - [x] [`#pl` Pouvoir **réordonner** les fichiers dans la **playlist**.](https://git.io/vzyNc)
 - [x] [`#au` Les **visualisations** ne dependent plus du **volume**.](https://git.io/vzyNl)
 - [x] [`#pl` `#de` **Drop** des fichiers ou l'on veut dans la **playlist**.](https://git.io/vzWaw)
 - [x] [`#au` `#cn` Bouton **toggle** pour les **visualisations**.](https://git.io/vzyN9)
 - [x] [`#cn` `#pl` Bouton toggle **shuffleOn/Off**.](https://git.io/vzGnV)
-- [x] [`#au` **Visualisation**: **oscilloscope**.](https://git.io/vzGCM)  
-`Jan. 2016`  
+- [x] [`#au` **Visualisation**: **oscilloscope**.](https://git.io/vzGCM)
+
+###### `dec. 2015` :
 - [x] [`#cn` `#pl` Bouton toggle **none/normal/loopOne/All**.](http://git.io/vEh6E)
 - [x] [`#st` **Synchroniser** le **`font-size`** des **sous-titres** avec la taille de la vidéo](http://git.io/vEsIk)
 - [x] [`#st` **Placer** les **sous-titres** sur la vidéo et non en bas de l'écran.](http://git.io/vELcY)
 - [x] [`#cn` `#pl` `#kb` Boutons **prev/next** + **raccourcis** `p` et `n`.](http://git.io/vEJid)
-- [x] [`#pl` **Append** les fichiers dropped, dans la **playlist** sur la forme de **liens cliquables**.](http://git.io/v0dev)  
-`Dec. 2015`  
+- [x] [`#pl` **Append** les fichiers dropped, dans la **playlist** sur la forme de **liens cliquables**.](http://git.io/v0dev)
+
+###### `oct. 2015` :
 - [x] [`#pl` `#kb` Faire le conteneur HTML pour la **playlist** (`ctrl`+`L`).](http://git.io/vWKF8)
 - [x] [`#kb` Faire en sorte que sur **Mac** la touche **`⌘`** soit égale à **`Ctrl`**.](http://git.io/vWnaQ)
 - [x] [`#cn` `#st` Avoir un **menu** pour choisir ses **sous-titres** (sur le bouton **CC**).](http://git.io/vWeih)
@@ -36,8 +40,9 @@
 - [x] [`#cn` Afficher un **loader** sur la **thumbnail** le temps d'update le `currentTime`.](http://git.io/vcMED)
 - [x] [`#st` `#kb` **Raccourcis** `g` et `h` pour **synchroniser** les **sous-titres** dans le temps.](http://git.io/vc1Ql)
 - [x] [`#cn` `#kb` Bouton **stop** + **raccourci** `s`.](http://git.io/vc1K5)
-- [x] [`#cn` Mettre un **aperçu** de la vidéo **le long du slider** quand on passe la souris dessus.](http://git.io/vcuS0)  
-`Oct. 2015`  
+- [x] [`#cn` Mettre un **aperçu** de la vidéo **le long du slider** quand on passe la souris dessus.](http://git.io/vcuS0)
+
+###### `sept. 2015` :
 - [x] [`#cn` Afficher une **infobulle CSS** lors du survol des éléments des contrôles.](http://git.io/vcCqu)
 - [x] [`#cn` `#jq` Coder un *jquery-element* pour les infobulles: **tooltip**.](http://git.io/vc4WI)
 - [x] [`#fl` Permettre de **drop un dossier** (fonctionne seulement avec *Chrome*).](http://git.io/vnomV)
@@ -57,8 +62,7 @@
 - [x] [`#cn` `#fl` **Afficher** le **titre du fichier** sur l'écran lors du drop.](http://git.io/vnENp)
 - [x] [`#cn` Ré-écrire les **contrôles** pour pouvoir **désactiver ceux par défaut**.](http://git.io/vnENo)
 - [x] [`#fl` Permettre de **drop** des sous-titres **`WebVTT`**.](http://git.io/vnENb)
-- [x] [`#fl` **First commit**: permettre de **drop** un **mp4**.](http://git.io/vnPJO)  
-`Sept. 2015`
+- [x] [`#fl` **First commit**: permettre de **drop** un **mp4**.](http://git.io/vnPJO)
 
 ###### Notes :
 * `#au` : **audio**

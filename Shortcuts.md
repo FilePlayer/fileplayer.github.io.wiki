@@ -1,4 +1,14 @@
-###### Keyboard
+## Mouse
+
+Raccourci               | Action
+----------------------- | -----------------------
+`double click`          | Active ou désactive le mode **plein écran**
+`scroll up`             | Monte le **volume**
+`scroll down`           | Baisse le **volume**
+
+## Keyboard
+
+:information_source: Sur **Mac**, la touche `ctrl` ou `cmd` répondent de la même manière.
 
 Raccourci               | Action
 ----------------------- | -----------------------
@@ -28,13 +38,3 @@ Raccourci               | Action
 `alt` + `H`             | Décalle les **sous-titres** de `+1s`
 `ctrl` + `G`            | Décalle les **sous-titres** de `-5s`
 `ctrl` + `H`            | Décalle les **sous-titres** de `+5s`
-
-:information_source: Sur **Mac**, la touche `ctrl` ou `cmd` répondent de la même manière.
-
-###### Mouse
-
-Raccourci               | Action
------------------------ | -----------------------
-`double click`          | Active ou désactive le mode **plein écran**
-`scroll up`             | Monte le **volume**
-`scroll down`           | Baisse le **volume**

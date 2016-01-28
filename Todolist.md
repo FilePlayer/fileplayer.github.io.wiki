@@ -7,8 +7,6 @@
 - [ ] `#cn` `#de` Avoir un champ **`URL`** pour loader des fichiers en **streaming**.
 - [ ] `#st` `#fl` Détecter les **sous-titres** encodés en **windows-1252**.
 - [ ] `#cn` Slider **rotation**, modifier la rotation de la source video dans le player.
-- [ ] `#cn` Rendre **cuteSlider** compatible **tactile**.
-- [ ] `#cn` **Bloquer** le `dblclick` qui **zoom** automatiquement sur **mobile**.
 - [ ] `#cn` **Slider** pour modifier la **vitesse** de lecture.
 - [ ] `#cn` Faire en sorte que le **slider** permettent de se déplacer avec une **précision variable**.
 

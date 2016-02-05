@@ -12,6 +12,8 @@
 
 ----
 ###### `jan. 2016` :
+- [x] [`#pl` `#de` La taille de la **playlist** est maintenant en **`%`**.](https://git.io/vgnaB)
+- [x] [`#pl` `#de` La **playlist** devient translucide et s'affiche **sur** l'écran.](https://git.io/vgn2d)
 - [x] [`#ck` **Sauvegarder** les **préférences** dans des `cookies`.](https://git.io/vzQ9n)
 - [x] [`#pl` Pouvoir **réordonner** les fichiers dans la **playlist**.](https://git.io/vzyNc)
 - [x] [`#au` Les **visualisations** ne dependent plus du **volume**.](https://git.io/vzyNl)

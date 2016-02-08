@@ -11,10 +11,12 @@
 - [ ] `#cn` `#pl` Faire un peu apparaître la **playlist** lors du **drag** de fichiers.
 
 ----
-###### `jan. 2016` :
+###### `fev. 2016` :
 - [x] [`#cn` **Slider** pour modifier la **vitesse** de lecture.](https://git.io/vg0Od)
 - [x] [`#pl` `#de` La taille de la **playlist** est maintenant en **`%`**.](https://git.io/vgnaB)
 - [x] [`#pl` `#de` La **playlist** devient translucide et s'affiche **sur** l'écran.](https://git.io/vgn2d)
+
+###### `jan. 2016` :
 - [x] [`#ck` **Sauvegarder** les **préférences** dans des `cookies`.](https://git.io/vzQ9n)
 - [x] [`#pl` Pouvoir **réordonner** les fichiers dans la **playlist**.](https://git.io/vzyNc)
 - [x] [`#au` Les **visualisations** ne dependent plus du **volume**.](https://git.io/vzyNl)

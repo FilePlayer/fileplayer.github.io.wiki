@@ -7,11 +7,11 @@
 - [ ] `#cn` `#de` Avoir un champ **`URL`** pour loader des fichiers en **streaming**.
 - [ ] `#st` `#fl` Détecter les **sous-titres** encodés en **windows-1252**.
 - [ ] `#cn` Slider **rotation**, modifier la rotation de la source video dans le player.
-- [ ] `#cn` **Slider** pour modifier la **vitesse** de lecture.
 - [ ] `#cn` Faire en sorte que le **slider** permettent de se déplacer avec une **précision variable**.
-
+- [ ] `#cn` `#pl` Faire un peu apparaître la **playlist** lors du **drag** de fichiers.
 ----
 ###### `jan. 2016` :
+- [x] [`#cn` **Slider** pour modifier la **vitesse** de lecture.](https://git.io/vg0Od)
 - [x] [`#pl` `#de` La taille de la **playlist** est maintenant en **`%`**.](https://git.io/vgnaB)
 - [x] [`#pl` `#de` La **playlist** devient translucide et s'affiche **sur** l'écran.](https://git.io/vgn2d)
 - [x] [`#ck` **Sauvegarder** les **préférences** dans des `cookies`.](https://git.io/vzQ9n)

@@ -9,6 +9,7 @@
 - [ ] `#cn` Slider **rotation**, modifier la rotation de la source video dans le player.
 - [ ] `#cn` Faire en sorte que le **slider** permettent de se déplacer avec une **précision variable**.
 - [ ] `#cn` `#pl` Faire un peu apparaître la **playlist** lors du **drag** de fichiers.
+
 ----
 ###### `jan. 2016` :
 - [x] [`#cn` **Slider** pour modifier la **vitesse** de lecture.](https://git.io/vg0Od)

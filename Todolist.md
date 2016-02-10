@@ -1,5 +1,5 @@
 ###### To do :
-- [ ] `#fl` `#au` Accepter les **fichiers  avec un header autre que **CORS**.
+- [ ] `#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#cn` Mode **image par image**.
 - [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.

@@ -1,5 +1,5 @@
 ###### To do :
-- [ ] `#fl` `#au` Accepter les fichiers externes avec un header autre que **CORS**.
+- [ ] `#fl` `#au` Accepter les **fichiers  avec un header autre que **CORS**.
 - [ ] `#cn` Utiliser l'attribut **loop** de la **vidéo** pour le **repeat one**.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#cn` Mode **image par image**.

@@ -1,4 +1,6 @@
 ###### To do :
+- [ ] `#fl` `#au` Accepter les fichiers externes avec un header autre que **CORS**.
+- [ ] `#cn` Utiliser l'attribut **loop** de la **vidéo** pour le **repeat one**.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#cn` Mode **image par image**.
 - [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.
@@ -11,7 +13,7 @@
 
 ----
 ###### `fev. 2016` :
-- [x] [`#cn` `#de` `#ax` Avoir un champ **`URL`** pour loader des fichiers en **streaming**.](https://git.io/vg20x)
+- [x] [`#pl` `#de` `#ax` Avoir un champ **`URL`** pour loader des fichiers en **streaming**.](https://git.io/vg20x)
 - [x] [`#cn` **Slider** pour modifier la **vitesse** de lecture.](https://git.io/vg0Od)
 - [x] [`#pl` `#de` La taille de la **playlist** est maintenant en **`%`**.](https://git.io/vgnaB)
 - [x] [`#pl` `#de` La **playlist** devient translucide et s'affiche **sur** l'écran.](https://git.io/vgn2d)
@@ -73,10 +75,8 @@
 * `#ck` : **cookie**
 * `#cn` : **controls**
 * `#de` : **design**
-* `#em` : **embed**
 * `#fl` : **files**
 * `#kb` : **keyboard**
 * `#pl` : **playlist**
 * `#st` : **subtitles**
-* `#ut` : **unit tests**
 * `#jq` : [**jquery-element**](https://github.com/jquery-element/)

@@ -12,6 +12,7 @@
 
 ----
 ###### `fev. 2016` :
+https://git.io/vgxb2
 - [x] [`#cn` `#pl` Utiliser l'attribut **loop** de la **vidéo** pour le mode: _**repeat one**_.](https://git.io/vg2z8)
 - [x] [`#pl` `#de` `#ax` Avoir un champ **`URL`** pour loader des fichiers en **streaming**.](https://git.io/vg20x)
 - [x] [`#cn` **Slider** pour modifier la **vitesse** de lecture.](https://git.io/vg0Od)

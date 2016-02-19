@@ -1,6 +1,14 @@
 ###### To do :
 - [ ] `#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.
+- [ ] `#cn` Bouton pour télécharger un **screenshot**.
 - [ ] `#cn` **répétition AB**.
+- [ ] `#ux` **Affichages des erreurs/console d'erreur**.
+- [ ] `#vd` **Gérer film 3D**.
+- [ ] `#vd` **3D => 2D**.
+- [ ] `#vd` **Filtre couleur**.
+- [ ] `#au` **Equalyser**.
+- [ ] `#de` `#st` **Skins + sub colorblind**.
+- [ ] `#ux` **Recherche de features**.
 - [ ] `#cn` Mode **image par image**.
 - [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.
 - [ ] `#st` `#cn` Pouvoir **grossir** les **sous-titres**.
@@ -72,6 +80,7 @@
 
 ###### Notes :
 * `#au` : **audio**
+* `#vd` : **video**
 * `#ax` : **ajax**
 * `#ck` : **cookie**
 * `#cn` : **controls**

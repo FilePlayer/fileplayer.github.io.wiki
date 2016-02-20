@@ -1,15 +1,15 @@
 ###### To do :
 - [ ] `#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.
-- [ ] `#cn` Bouton pour télécharger un **screenshot**.
+- [ ] `#cn` Bouton pour faire et télécharger un **screenshot**.
 - [ ] `#cn` **répétition AB**.
-- [ ] `#ux` **Affichages des erreurs/console d'erreur**.
-- [ ] `#vd` **Gérer film 3D**.
-- [ ] `#vd` **3D => 2D**.
-- [ ] `#vd` **Filtre couleur**.
-- [ ] `#au` **Equalyser**.
+- [ ] `#cn` `#ux` Mettre en place une **console d'erreur**.
+- [ ] `#vd` Lire les films **3D**.
+- [ ] `#vd` Pouvoir lire les films **3D** en version **2D** classique.
+- [ ] `#cn` `#vd` **Filtres couleur**.
+- [ ] `#cn` `#au` **Equalyser**.
 - [ ] `#de` `#st` **Skins + sub colorblind**.
 - [ ] `#ux` **Recherche de features**.
-- [ ] `#cn` Mode **image par image**.
+- [ ] `#cn` `#vd` Mode **image par image**.
 - [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.
 - [ ] `#st` `#cn` Pouvoir **grossir** les **sous-titres**.
 - [ ] `#st` `#cn` Pouvoir **déplacer** les **sous-titres verticalement** avec la **souris**.
@@ -89,4 +89,5 @@
 * `#kb` : **keyboard**
 * `#pl` : **playlist**
 * `#st` : **subtitles**
+* `#ux` : **user experience**
 * `#jq` : [**jquery-element**](https://github.com/jquery-element/)

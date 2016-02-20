@@ -7,7 +7,6 @@
 - [ ] `#cn` `#vd` **Filtres couleur**.
 - [ ] `#cn` `#au` **Equalyser**.
 - [ ] `#de` `#st` **Skins + sub colorblind**.
-- [ ] `#ux` **Recherche de features**.
 - [ ] `#cn` `#vd` Mode **image par image**.
 - [ ] `#st` `#cn` Pouvoir **grossir** les **sous-titres**.
 - [ ] `#st` `#cn` Pouvoir **déplacer** les **sous-titres verticalement** avec la **souris**.

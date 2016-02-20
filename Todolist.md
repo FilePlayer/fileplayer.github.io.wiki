@@ -1,6 +1,5 @@
 ###### To do :
 - [ ] `#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.
-- [ ] `#cn` Bouton pour faire et télécharger un **screenshot**.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#cn` `#ux` Mettre en place une **console d'erreur**.
 - [ ] `#vd` Lire les films **3D**.
@@ -10,7 +9,6 @@
 - [ ] `#de` `#st` **Skins + sub colorblind**.
 - [ ] `#ux` **Recherche de features**.
 - [ ] `#cn` `#vd` Mode **image par image**.
-- [ ] `#au` `#cn` **Menu** pour choisir les **visualisations**.
 - [ ] `#st` `#cn` Pouvoir **grossir** les **sous-titres**.
 - [ ] `#st` `#cn` Pouvoir **déplacer** les **sous-titres verticalement** avec la **souris**.
 - [ ] `#st` `#fl` Détecter les **sous-titres** encodés en **windows-1252**.
@@ -20,6 +18,8 @@
 
 ----
 ###### `fev. 2016` :
+- [x] [`#cn` Bouton pour faire et télécharger un **screenshot**.](https://git.io/v2UjW)
+- [x] [`#au` `#cn` **Menu** pour choisir les **visualisations**.](https://git.io/v2UjR)
 - [x] [`#de` Avoir un **retour visuel** quand le fichier est **en cours de chargement**.](https://git.io/vgxb2)
 - [x] [`#cn` `#pl` Utiliser l'attribut **loop** de la **vidéo** pour le mode: _**repeat one**_.](https://git.io/vg2z8)
 - [x] [`#pl` `#de` `#ax` Avoir un champ **`URL`** pour loader des fichiers en **streaming**.](https://git.io/vg20x)

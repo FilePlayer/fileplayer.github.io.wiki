@@ -8,4 +8,4 @@
 * On **`Firefox/IE`** the `File API` can't read a folder, only a list of files.
 * On **`Edge`** the `Drag and drop API` isn't ready yet.
 * On **`IE`** there is no `AudioContext API`, so no audio visualisation at all.
-* On **`IE`** there is no support for `WAV` files.
+* On **`IE`** there is no support for `WAV` and `OGG` files.

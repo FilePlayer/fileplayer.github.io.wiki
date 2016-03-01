@@ -1,7 +1,5 @@
 ###### To do :
-- [ ] `#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.
 - [ ] `#cn` **répétition AB**.
-- [ ] `#cn` `#ux` Mettre en place une **console d'erreur**.
 - [ ] `#vd` Lire les films **3D**.
 - [ ] `#vd` Pouvoir lire les films **3D** en version **2D** classique.
 - [ ] `#cn` `#vd` **Filtres couleur**.
@@ -16,7 +14,11 @@
 - [ ] `#cn` `#pl` Faire un peu apparaître la **playlist** lors du **drag** de fichiers.
 
 ----
+###### `mars. 2016` :
+- [x] [`#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.](https://git.io/v26wk)
+
 ###### `fev. 2016` :
+- [x] [`#er` API pour afficher les **erreurs** (qui jusqu'à présent étaient silencieuses).](https://git.io/v26wa)
 - [x] [`#cn` Bouton pour faire et télécharger un **screenshot**.](https://git.io/v2UjW)
 - [x] [`#au` `#cn` **Menu** pour choisir les **visualisations**.](https://git.io/v2UjR)
 - [x] [`#de` Avoir un **retour visuel** quand le fichier est **en cours de chargement**.](https://git.io/vgxb2)
@@ -80,6 +82,7 @@
 ###### Notes :
 * `#au` : **audio**
 * `#vd` : **video**
+* `#er` : **error**
 * `#ax` : **ajax**
 * `#ck` : **cookie**
 * `#cn` : **controls**

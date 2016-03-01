@@ -1,4 +1,5 @@
 ###### To do :
+- [ ] `#fl` Revoir le type des fichiers (**audio/video**) car un fichier `ogg` peut aussi être une vidéo.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#vd` Lire les films **3D**.
 - [ ] `#vd` Pouvoir lire les films **3D** en version **2D** classique.

@@ -1,4 +1,5 @@
 ###### To do :
+- [ ] `#vd` Utiliser **`video.buffered`** pour avoir un retour ce qui est **bufferisé**.
 - [ ] `#fl` Revoir le type des fichiers (**audio/video**) car un fichier `ogg` peut aussi être une vidéo.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#vd` Lire les films **3D**.

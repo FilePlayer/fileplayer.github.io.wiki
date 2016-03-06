@@ -1,5 +1,4 @@
 ###### To do :
-- [ ] `#vd` Utiliser **`video.buffered`** pour avoir un retour ce qui est **bufferisé**.
 - [ ] `#fl` Revoir le type des fichiers (**audio/video**) car un fichier `ogg` peut aussi être une vidéo.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#vd` Lire les films **3D**.
@@ -17,6 +16,7 @@
 
 ----
 ###### `mars. 2016` :
+- [x] `#vd` [Utiliser **`video.buffered`** pour avoir un retour ce qui est **bufferisé**.](https://git.io/v2A8r)
 - [x] [`#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.](https://git.io/v26wk)
 
 ###### `fev. 2016` :

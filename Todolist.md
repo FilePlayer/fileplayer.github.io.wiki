@@ -1,11 +1,9 @@
 ###### To do :
 - [ ] `#fl` Revoir le type des fichiers (**audio/video**) car un fichier `ogg` peut aussi être une vidéo.
 - [ ] `#cn` **répétition AB**.
-- [ ] `#vd` Lire les films **3D**.
-- [ ] `#vd` Pouvoir lire les films **3D** en version **2D** classique.
-- [ ] `#cn` `#vd` **Filtres couleur**.
-- [ ] `#cn` `#au` **Equalyser**.
-- [ ] `#de` `#st` **Skins + sub colorblind**.
+- [ ] `#vd` Pouvoir lire les films **3D** (dual screen) en version **2D** classique.
+- [ ] `#cn` `#vd` Proposer des **filtres couleur**.
+- [ ] `#cn` `#au` Coder un **Equalyser** pour l'audio.
 - [ ] `#cn` `#vd` Mode **image par image**.
 - [ ] `#st` `#cn` Pouvoir **grossir** les **sous-titres**.
 - [ ] `#st` `#cn` Pouvoir **déplacer** les **sous-titres verticalement** avec la **souris**.

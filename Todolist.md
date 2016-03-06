@@ -16,7 +16,7 @@
 
 ----
 ###### `mars. 2016` :
-- [x] `#vd` [Utiliser **`video.buffered`** pour avoir un retour ce qui est **bufferisé**.](https://git.io/v2A8r)
+- [x] [`#vd` Utiliser **`video.buffered`** pour avoir un retour ce qui est **bufferisé**.](https://git.io/v2A8r)
 - [x] [`#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.](https://git.io/v26wk)
 
 ###### `fev. 2016` :

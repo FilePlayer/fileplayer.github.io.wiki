@@ -16,8 +16,10 @@ npm install uglify-js -g
 - To use **npm** you have to install **Node.js**.  
     Go on [**nodejs**.org/en/download/](https://nodejs.org/en/download/) to download and install it for your system.
 
-After all that, you have to clone the FilePlayer's repositories:
+After all that, on your shell you have to do:
 ``` shell
+# In this tutorial, I don't approach the localhost settings part.
+# Here I assume you are using Wamp (http://www.wampserver.com/)
 cd /c/wamp/www/
 mkdir fileplayer
 cd fileplayer
@@ -26,11 +28,8 @@ git clone https://github.com/FilePlayer/visualisations.git
 git clone https://github.com/FilePlayer/fileplayer.github.io.git
 # If you want to have some tiny media test files you can clone also this one:
 git clone https://github.com/FilePlayer/test.git
-```
 
-After this step done, we have to build our **CSS** / **JS** :
-``` shell
-cd fileplayer/fileplayer.github.io
+cd fileplayer.github.io
 ./build.sh
 ```
 And just open your browser on `http://localhost/fileplayer/fileplayer.github.io/` and *normally*, it's works :)

@@ -1,4 +1,4 @@
-### How to build FilePlayer on your personnal localhost
+### How to build *FilePlayer* on your personnal localhost
 
 **FilePlayer** use [*Sass*](https://github.com/sass/sass) and [*UglifyJS*](https://github.com/mishoo/UglifyJS2) to build and compresse the **CSS** and the **JS** respectively.  
 To install these two softwares you have to execute :
@@ -33,4 +33,4 @@ After this step done, we have to build our **CSS** / **JS** :
 cd fileplayer/fileplayer.github.io
 ./build.sh
 ```
-And just open your browser on `http://localhost/fileplayer/fileplayer.github.io/` and *normally*, it's works (or not) :)
+And just open your browser on `http://localhost/fileplayer/fileplayer.github.io/` and *normally*, it's works :)

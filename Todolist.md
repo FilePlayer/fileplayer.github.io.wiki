@@ -1,4 +1,5 @@
 ###### To do :
+- [ ] `#cn` Modifier le **volume** non-linéairement.
 - [ ] `#fl` Revoir le type des fichiers (**audio/video**) car un fichier `ogg` peut aussi être une vidéo.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#vd` Pouvoir lire les films **3D** (dual screen) en version **2D** classique.

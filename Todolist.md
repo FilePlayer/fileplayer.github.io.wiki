@@ -1,5 +1,4 @@
 ###### To do :
-- [ ] `#cn` Modifier le **volume** non-linéairement.
 - [ ] `#fl` Revoir le type des fichiers (**audio/video**) car un fichier `ogg` peut aussi être une vidéo.
 - [ ] `#cn` **répétition AB**.
 - [ ] `#vd` Pouvoir lire les films **3D** (dual screen) en version **2D** classique.
@@ -15,6 +14,7 @@
 
 ----
 ###### `mars. 2016` :
+- [x] [`#cn` Modifier le **volume** non-linéairement.](https://git.io/vanBg)
 - [x] [`#vd` Utiliser **`video.buffered`** pour avoir un retour ce qui est **bufferisé**.](https://git.io/v2A8r)
 - [x] [`#fl` `#au` Accepter les **fichiers externes** avec un header autre que **CORS**.](https://git.io/v26wk)
 

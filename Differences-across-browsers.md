@@ -1,4 +1,4 @@
-# List of the differences across **Chrome**, **Firefox**, **IE**, **Edge**
+# List of the differences across _**Chrome**_, _**Firefox**_, _**IE**_, _**Edge**_
 
 ##### Good points 
 * On **`Edge/IE11`** the local files are **read faster** than Chrome and cie.

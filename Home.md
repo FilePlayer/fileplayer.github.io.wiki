@@ -1,1 +1,13 @@
-Welcome to the fileplayer.github.io wiki!
+# Welcome to the __*FilePlayer*__ 's wiki!
+
+__*FilePlayer*__ is currently another great demo of what is possible to do in **HTML5**.  
+This project use **a lot of different technologies** :
+* [**CSS3**](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3) (with [**_Sass_**](http://sass-lang.com/))
+* [**File**](https://developer.mozilla.org/en-US/docs/Web/API/File)
+    * [**`<input type="file" multiple/>`**](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications)
+    * [**Drag and drop API**](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
+* [**HTML5**](https://developer.mozilla.org/en-US/docs/Web/Guide/
+    * [**`<video>`**](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)
+* [**JavaScript**](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (with [**_UglifyJS_**](https://github.com/mishoo/UglifyJS2))
+* [**WebAudio**](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
+* [**WebGL**](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) (with [**_three.js_**](http://threejs.org/))

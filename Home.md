@@ -18,3 +18,7 @@ This project use **a lot of different technologies** :
 * [**JavaScript**](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (with [**_UglifyJS_**](https://github.com/mishoo/UglifyJS2))
 * [**WebAudio**](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
 * [**WebGL**](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) (with [**_three.js_**](http://threejs.org/))
+
+### :wrench: How to contribute ?
+
+See the *how to build* page.

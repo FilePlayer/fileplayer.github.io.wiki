@@ -14,6 +14,7 @@
 
 ----
 ###### `mars. 2016` :
+- [x] [WebGL **Vidéo immersive** (360°)](https://git.io/vVJkB)
 - [x] [Modifier le **volume** non-linéairement.](https://git.io/vanBg)
 - [x] [Utiliser **`video.buffered`** pour avoir un retour ce qui est **bufferisé**.](https://git.io/v2A8r)
 - [x] [Accepter les **fichiers externes** avec un header autre que **CORS**.](https://git.io/v26wk)

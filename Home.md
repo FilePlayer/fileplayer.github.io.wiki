@@ -1,6 +1,11 @@
 # Welcome to the __*FilePlayer*__ 's wiki!
 
-__*FilePlayer*__ is currently another great demo of what is possible to do in **HTML5**.  
+### :information_source: What is FilePlayer ?
+
+__*FilePlayer*__ is currently another great demo of what is possible to do in **HTML5**.
+
+### :computer: The technologies used
+
 This project use **a lot of different technologies** :
 * [**CSS3**](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3) (with [**_Sass_**](http://sass-lang.com/))
 * [**File**](https://developer.mozilla.org/en-US/docs/Web/API/File)

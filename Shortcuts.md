@@ -1,40 +1,40 @@
 ## Mouse
 
-Raccourci               | Action
+Shortcut                | Action
 ----------------------- | -----------------------
-`double click`          | Active ou désactive le mode **plein écran**
-`scroll up`             | Monte le **volume**
-`scroll down`           | Baisse le **volume**
+`double click`          | Toggle the **fullscreen** mode
+`scroll up`             | Increase the **volume**
+`scroll down`           | Decrease the **volume**
 
 ## Keyboard
 
-:information_source: Sur **Mac**, la touche `ctrl` ou `cmd` répondent de la même manière.
+:information_source: On **Mac**, the keys `ctrl` and `cmd` make the same action.
 
-Raccourci               | Action
+Shortcut                | Action
 ----------------------- | -----------------------
-`F11`                   | Active ou désactive le mode **plein écran**
-`espace`                | **Play** / **Pause**
+`F11`                   | Toggle the **fullscreen** mode
+`space`                 | **Play** / **Pause**
 `S`                     | **Stop**
-`-`                     | **Ralentit** la lecture
-`+`                     | **Accélère** la lecture
-:arrow_left:            | **Recule** de `1` seconde
-:arrow_right:           | **Avance** de `1` seconde
-`shift` + :arrow_left:  | **Recule** de `3` secondes
-`shift` + :arrow_right: | **Avance** de `3` secondes
-`alt`   + :arrow_left:  | **Recule** de `10` secondes
-`alt`   + :arrow_right: | **Avance** de `10` secondes
-`ctrl`  + :arrow_left:  | **Recule** de `60` secondes
-`ctrl`  + :arrow_right: | **Avance** de `60` secondes
-`ctrl`  + :arrow_up:    | Monte le **volume** de `5%`
-`ctrl`  + :arrow_down:  | Baisse le **volume** de `5%`
-`ctrl`  + `L`           | Ouvre ou ferme la **playlist**
-`P`                     | Lire le fichier **précédent**
-`N`                     | Lire le fichier **suivant**
-`G`                     | Décalle les **sous-titres** de `-50ms`
-`H`                     | Décalle les **sous-titres** de `+50ms`
-`shift` + `G`           | Décalle les **sous-titres** de `-250ms`
-`shift` + `H`           | Décalle les **sous-titres** de `+250ms`
-`alt` + `G`             | Décalle les **sous-titres** de `-1s`
-`alt` + `H`             | Décalle les **sous-titres** de `+1s`
-`ctrl` + `G`            | Décalle les **sous-titres** de `-5s`
-`ctrl` + `H`            | Décalle les **sous-titres** de `+5s`
+`-`                     | **Slow down** the playbackRate
+`+`                     | **Accelerate** the playbackRate
+:arrow_left:            | Move **backward** of `1` second
+:arrow_right:           | Move **forward** of `1` second
+`shift` + :arrow_left:  | Move **backward** of `3` seconds
+`shift` + :arrow_right: | Move **forward** of `3` seconds
+`alt`   + :arrow_left:  | Move **backward** of `10` seconds
+`alt`   + :arrow_right: | Move **forward** of `10` seconds
+`ctrl`  + :arrow_left:  | Move **backward** of `60` seconds
+`ctrl`  + :arrow_right: | Move **forward** of `60` seconds
+`ctrl`  + :arrow_up:    | Increase the **volume** of `5%`
+`ctrl`  + :arrow_down:  | Decrease the **volume** of `5%`
+`ctrl`  + `L`           | Toggle the **playlist**
+`P`                     | Play the **previous** file
+`N`                     | Play the **next** file
+`G`                     | Shift **subtitles** of `-50ms`
+`H`                     | Shift **subtitles** of `+50ms`
+`shift` + `G`           | Shift **subtitles** of `-250ms`
+`shift` + `H`           | Shift **subtitles** of `+250ms`
+`alt` + `G`             | Shift **subtitles** of `-1s`
+`alt` + `H`             | Shift **subtitles** of `+1s`
+`ctrl` + `G`            | Shift **subtitles** of `-5s`
+`ctrl` + `H`            | Shift **subtitles** of `+5s`

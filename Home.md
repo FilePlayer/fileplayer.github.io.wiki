@@ -6,7 +6,8 @@ This project use **a lot of different technologies** :
 * [**File**](https://developer.mozilla.org/en-US/docs/Web/API/File)
     * [**`<input type="file" multiple/>`**](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications)
     * [**Drag and drop API**](https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API)
-* [**HTML5**](https://developer.mozilla.org/en-US/docs/Web/Guide/
+* [**HTML5**](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
+    * [**`<canvas>`**](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas)
     * [**`<video>`**](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)
 * [**JavaScript**](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (with [**_UglifyJS_**](https://github.com/mishoo/UglifyJS2))
 * [**WebAudio**](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)

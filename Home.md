@@ -1,6 +1,6 @@
 # Welcome to the __*FilePlayer*__ 's wiki!
 
-### :information_source: What is FilePlayer ?
+### :information_source: What is *FilePlayer* ?
 
 __*FilePlayer*__ is currently another great demo of what is possible to do in **HTML5**.
 

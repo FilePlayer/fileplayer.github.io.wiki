@@ -4,22 +4,23 @@
 
 __*FilePlayer*__ is currently another great demo of what is possible to do in **HTML5**.
 
-How to start ?
-	- Drag'n'drop one or more files in the visualisation area.
+__*How to start?*__  
+- Drag'n'drop one or more files in the visualisation area.  
 Or
-	- Open a dialog box by :
-		* using Ctrl+O shortcut
-		* clicking the "Folder" button
-		* clicking the "Play" button if the playlist is empty
-		Select one or more files then click "Open"
+- Open a dialog box by :  
+  *  using Ctrl+O shortcut
+  *  clicking the "Folder" button
+  *  clicking the "Play" button if the playlist is empty  
+Then select one or more files and click "Open".  
 
-Enjoy! ;)
+__*Enjoy!*__ ;)
 
-File formats accepted:
-	- Audio : mp3-ogg-wav-weba
-	- Video : mp4-ogm-mpeg-mpg-webm
+__*File formats accepted :*__  
+- Audio : mp3-ogg-wav-weba
+- Video : mp4-ogm-mpeg-mpg-webm
 
-Play controls at the bottom-left
+###Controls###
+####Playback controls (bottom-left)####
 From left to right :
 	- Folder button (or Ctrl+O) : add the selected file(s) in the playlist and play it right away.
 	  If the playlist is not empty, the new added file(s) will be placed next to the current file.

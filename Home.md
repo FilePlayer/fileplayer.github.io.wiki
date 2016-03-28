@@ -16,8 +16,9 @@ Then select one or more files and click "Open".
 __*Enjoy!*__ ;)
 
 __*File formats accepted :*__  
-- Audio : mp3-ogg-wav-weba
-- Video : mp4-ogm-mpeg-mpg-webm
+- Audio : `mp3`, `ogg`, `wav`, `weba`
+- Video : `mp4`, `ogm`, `webm`
+- Subtitles : `srt`, `vtt`
 
 ###Controls###
 ####Playback controls (bottom-left)####

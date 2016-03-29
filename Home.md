@@ -9,10 +9,10 @@ It's an open source web media player. See below for a complete list of the techn
 FilePlayer plays audio and video, including immersive 360-degree videos, in your browser.  
 
 Just create a playlist by adding local files or streaming links and play it!  
-You can change the files' order simply by dragging them or shuffle the playlist. Repeat modes are also available. 
-Subtitles/lyrics can be added to video/audio files. If needed, the delay can be easily adjusted.
-Display analyzer during audio playback is possible! Select one from the available or code your own with Canvas/WebGL and add it!
-More options are available : full screen, frame capture, changing the brightness of the video/visualization or the playback speed...
+You can change the files' order simply by dragging them or shuffle the playlist. Repeat modes are also available.  
+Subtitles/lyrics can be added to video/audio files. If needed, the delay can be easily adjusted.  
+Display analyzer during audio playback is possible! Select one from the available or code your own with Canvas/WebGL and add it!  
+More options are available : full screen, frame capture, changing the brightness of the video/visualization or the playback speed...  
 
 For a better experience we activated a lot of usual keyboard shortcuts. See the list here.  
 Need some help? Take a look at the user documentation.  

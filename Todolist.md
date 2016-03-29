@@ -1,3 +1,6 @@
+Here is our **todolist**, if you think something is missing, you are welcome to [open an **issue**](https://github.com/FilePlayer/fileplayer.github.io/issues).  
+The todolist was initialy written in french but we'll continue it in english and we will translate the rest later.
+
 ###### To do :
 - [ ] Revoir le type des fichiers (**audio/video**) car un fichier `ogg` peut aussi être une vidéo.
 - [ ] **répétition AB**.

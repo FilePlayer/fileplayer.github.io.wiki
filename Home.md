@@ -14,10 +14,10 @@ Subtitles/lyrics can be added to video/audio files. If needed, the delay can be 
 Display analyzer during audio playback is possible! Select one from the available or code your own with Canvas/WebGL and add it!
 More options are available : full screen, frame capture, changing the brightness of the video/visualization or the playback speed...
 
-For a better experience we activated a lot of usual keyboard shortcuts. See the list here.
-Need some help? Take a look at the user documentation.
-All the browser doesn't work the same, if you find some problems, maybe the solution can be here.
-If you like this project and you want to contribute or if you are just curious, maybe these section could be of interest to you. 
+For a better experience we activated a lot of usual keyboard shortcuts. See the list here.  
+Need some help? Take a look at the user documentation.  
+All the browser doesn't work the same, if you find some problems, maybe the solution can be here.  
+If you like this project and you want to contribute or if you are just curious, maybe these section could be of interest to you.  
 
 ### :computer: The technologies used
 

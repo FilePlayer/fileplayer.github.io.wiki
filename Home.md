@@ -28,6 +28,6 @@ This project use **a lot of different technologies** :
 
 ### :wrench: How to contribute ?
 
-Currently, the project is still in an active rush development. But **any contribution is welcome**! :)  
-You can start by [**opening an issue**](https://github.com/FilePlayer/fileplayer.github.io/issues) to propose a new idea and we will keep the [**todolist**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Todolist) synced.  
+Currently we are not developing this project actively because we are rushing [*GridSound*](https://github.com/GridSound/gridsound.github.io/wiki) for the moment.  
+But **any contribution is welcome**! :) You can start by [**opening an issue**](https://github.com/FilePlayer/fileplayer.github.io/issues) to propose a new idea and we will keep the [**todolist**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Todolist) synced.  
 See the [_**How to build**_](https://github.com/FilePlayer/fileplayer.github.io/wiki/How-to-build) page to learn how to build _FilePlayer_ on your personnal localhost.

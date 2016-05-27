@@ -11,6 +11,13 @@ More options are available, please enjoy ! :)
 If you need some help, take a look [**here**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Help).  
 Sadly all the browsers doesn't work the same, see this [**page**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Differences-across-browsers) if you think you've found a new bug.  
 
+### :art: Screenshots
+<img src="http://i.imgur.com/wHG0qbs.jpg" width="300"/>
+<img src="http://i.imgur.com/OvPV3YH.jpg" width="300"/>
+<img src="http://i.imgur.com/NRDwPod.jpg" width="300"/>
+<img src="http://i.imgur.com/K9IWUyx.jpg" width="300"/>
+<img src="http://i.imgur.com/jwPcnKD.jpg" width="300"/>
+
 ### :computer: The technologies used
 
 This project use **a lot of different technologies** :

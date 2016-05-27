@@ -2,7 +2,7 @@
 
 ### :information_source: What is *FilePlayer* ?
 
-__*FilePlayer*__ is another great demo of what is possible to do with the **HTML5**. It's an open source **web** media player, see below for a complete list of the technologies used. *FilePlayer* plays audio and video, including immersive 360-degree videos directly in your browser.  
+[__*FilePlayer.github.io*__](http://fileplayer.github.io) is another great online demo of what is possible to do with the **HTML5**. It's an open source **web** media player, see below for a complete list of the technologies used. *FilePlayer* plays audio and video, including immersive 360-degree videos directly in your browser.  
 
 Create a temporary **playlist** by adding **local** or **distant files**, you can change the files' order simply by **dragging** them or **shuffle** the playlist. Subtitles can be added to video files. We display **analyzer** during audio playback. For a better experience we activated a lot of **shortcuts** (see the [**complete list**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Shortcuts)).  
 

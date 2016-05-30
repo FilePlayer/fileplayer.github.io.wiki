@@ -11,7 +11,13 @@ More options are available, please enjoy ! :)
 If you need some help, take a look [**here**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Help).  
 Sadly all the browsers doesn't work the same, see this [**page**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Differences-across-browsers) if you think you've found a new bug.  
 
+### :wrench: How to contribute ?
+
+Currently we are not developing this project actively because we are rushing [*GridSound*](https://github.com/GridSound/gridsound.github.io/wiki) for the moment. But **any contribution is welcome**! :) You can start by [**opening an issue**](https://github.com/FilePlayer/fileplayer.github.io/issues) to propose a new idea and we will keep the [**todolist**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Todolist) synced.  
+See the [_**How to build**_](https://github.com/FilePlayer/fileplayer.github.io/wiki/How-to-build) page to learn how to build _FilePlayer_ on your personnal localhost.
+
 ### :art: Screenshots
+
 <img src="http://i.imgur.com/wHG0qbs.jpg" width="300"/>  
 <img src="http://i.imgur.com/OvPV3YH.jpg" width="300"/>
 <img src="http://i.imgur.com/NRDwPod.jpg" width="300"/>
@@ -32,8 +38,3 @@ This project use **a lot of different technologies** :
 * [**JavaScript**](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (with [**_UglifyJS_**](https://github.com/mishoo/UglifyJS2))
 * [**WebAudio**](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
 * [**WebGL**](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) (with [**_three.js_**](http://threejs.org/))
-
-### :wrench: How to contribute ?
-
-Currently we are not developing this project actively because we are rushing [*GridSound*](https://github.com/GridSound/gridsound.github.io/wiki) for the moment. But **any contribution is welcome**! :) You can start by [**opening an issue**](https://github.com/FilePlayer/fileplayer.github.io/issues) to propose a new idea and we will keep the [**todolist**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Todolist) synced.  
-See the [_**How to build**_](https://github.com/FilePlayer/fileplayer.github.io/wiki/How-to-build) page to learn how to build _FilePlayer_ on your personnal localhost.

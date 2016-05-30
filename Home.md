@@ -2,19 +2,14 @@
 
 ### :information_source: What is *FilePlayer* ?
 
-[__*FilePlayer.github.io*__](http://fileplayer.github.io) is another online demo of what is possible to do with the **HTML5**. It's an open source **web** media player, see below for a complete list of the technologies used. *FilePlayer* plays audio and video, including immersive 360-degree videos directly in your browser.  
+[__*FilePlayer.github.io*__](http://fileplayer.github.io) is another online demo of what is possible to do with the **HTML5**. It's an open source **web** media player, see below for a complete list of the technologies used. *FilePlayer* plays audio and video, including immersive 360-degree videos directly in your browser.
 
-Create a temporary **playlist** by adding **local** or **distant files**, you can change the files' order simply by **dragging** them or **shuffle** the playlist. Subtitles can be added to video files. We display **analyzer** during audio playback. For a better experience we activated a lot of **shortcuts** (see the [**complete list**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Shortcuts)).  
+Create a temporary **playlist** by adding **local** or **distant files**, you can change the files' order simply by **dragging** them or **shuffle** the playlist. Subtitles can be added to video files. We display **analyzer** during audio playback. For a better experience we activated a lot of **shortcuts** (see the [**complete list**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Shortcuts)).
 
 More options are available, please enjoy ! :)
 
 If you need some help, take a look [**here**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Help).  
-Sadly all the browsers doesn't work the same, see this [**page**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Differences-across-browsers) if you think you've found a new bug.  
-
-### :wrench: How to contribute ?
-
-Since april 2016, we are not developing this project actively because we are rushing [*GridSound*](https://github.com/GridSound/gridsound.github.io/wiki) (another amazing project :smile:). But **any contribution is welcome**! :) You can start by [**opening an issue**](https://github.com/FilePlayer/fileplayer.github.io/issues) to propose a new idea and we will keep the [**todolist**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Todolist) synced.  
-See the [_**How to build**_](https://github.com/FilePlayer/fileplayer.github.io/wiki/How-to-build) page to learn how to build _FilePlayer_ on your personnal localhost.
+Sadly all the browsers doesn't work the same, see this [**page**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Differences-across-browsers) if you think you've found a new bug.
 
 ### :art: Screenshots
 
@@ -38,3 +33,8 @@ This project use **a lot of different technologies** :
 * [**JavaScript**](https://developer.mozilla.org/en-US/docs/Web/JavaScript) (with [**_UglifyJS_**](https://github.com/mishoo/UglifyJS2))
 * [**WebAudio**](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
 * [**WebGL**](https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API) (with [**_three.js_**](http://threejs.org/))
+
+### :wrench: How to contribute ?
+
+Since april 2016, we are not developing this project actively because we are rushing [*GridSound*](https://github.com/GridSound/gridsound.github.io/wiki) (another amazing project :smile:). But **any contribution is welcome**! :) You can start by [**opening an issue**](https://github.com/FilePlayer/fileplayer.github.io/issues) to propose a new idea and we will keep the [**todolist**](https://github.com/FilePlayer/fileplayer.github.io/wiki/Todolist) synced.  
+See the [_**How to build**_](https://github.com/FilePlayer/fileplayer.github.io/wiki/How-to-build) page to learn how to build _FilePlayer_ on your personnal localhost.
